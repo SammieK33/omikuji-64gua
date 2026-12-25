@@ -113,8 +113,8 @@ button:disabled{opacity:.5;cursor:default}
 // 期間：初めて引いた日から何日間引けるか
 const PERIOD_DAYS = 30;
 // 全員共通の期間（ランチ会用）
-const FIXED_START = "2026-09-27";
-const FIXED_END = "2026-10-26";
+const FIXED_START = "2026-12-25";
+const FIXED_END = "2027-01-24";
 
 // 八卦（下から上へ 1=陽 0=陰）
 const T = {
@@ -189,7 +189,7 @@ const H = [
 ["火水未済","かすいびせい","離","坎","未完成","なかなか完成しない。焦らず努力し才能を磨く時。より大きく発展する。"]
 ];
 
-const KEY = "ekikyo_kinavi_v1";
+const KEY = "ekikyo_kinavi_v2";
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
 const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
